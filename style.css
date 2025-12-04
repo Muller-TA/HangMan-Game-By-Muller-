@@ -1,0 +1,139 @@
+/* ===== General Styles ===== */
+
+.letter-placeholder {
+    font-size: 2rem;
+    margin: 0 5px;
+    display: inline-block;
+    width: 30px;
+    text-align: center;
+    border-bottom: 2px solid #d1fae5;
+}
+
+/* ===== Hangman Draw Container ===== */
+.the-draw {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* Stand */
+.the-stand {
+    position: absolute;
+    bottom: 0;
+    left: 20%;
+    width: 10px;
+    height: 100%;
+    background-color: #064e3b;
+}
+
+/* Top horizontal beam */
+.the-hang {
+    position: absolute;
+    top: 0;
+    left: 20%;
+    width: 120px;
+    height: 10px;
+    background-color: #064e3b;
+}
+
+/* Rope */
+.the-rope {
+    position: absolute;
+    top: 10px;
+    left: 138px;
+    width: 4px;
+    height: 40px;
+    background-color: #facc15;
+}
+
+/* ===== Man Body Parts ===== */
+
+
+/* Body */
+/* ===== Man Body Parts ===== */
+.the-man .head,
+.the-man .body,
+.the-man .arm-left,
+.the-man .arm-right,
+.the-man .leg-left,
+.the-man .leg-right {
+    display: none;
+    position: absolute;
+    background-color: #222;
+    transition: all 0.3s ease;
+}
+
+.the-man .head {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 4px solid #222;
+    top: 50px;
+    left: 105px;
+    background-color: transparent;
+}
+
+.the-man .body {
+    width: 4px;
+    height: 110px;
+    background-color: #222;
+    top: 105px;
+    left: 130px;
+}
+
+.the-man .arm-left {
+    width: 50px;
+    height: 4px;
+    background-color: #222;
+    top: 140px;
+    left: 85px;
+    transform: rotate(-45deg);
+    transform-origin: right top;
+}
+
+.the-man .arm-right {
+    width: 50px;
+    height: 4px;
+    background-color: #222;
+    top: 140px;
+    left: 134px;
+    transform: rotate(45deg);
+    transform-origin: left top;
+}
+
+.the-man .leg-left {
+    width: 50px;
+    height: 4px;
+    background-color: #222;
+    top: 210px;
+    left: 80px;
+    transform: rotate(-45deg);
+    transform-origin: right top;
+}
+
+.the-man .leg-right {
+    width: 50px;
+    height: 4px;
+    background-color: #222;
+    top: 210px;
+    left: 134px;
+    transform: rotate(45deg);
+    transform-origin: left top;
+}
+.mob-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+}
+
+.letter-button:hover:not(:disabled) {
+    background-color: #10b981;
+    transform: translateY(-2px) scale(1.05);
+}
+
+.letter-button:disabled {
+    background-color: #064e3b;
+    color: #9ca3af;
+    opacity: 0.6;
+    cursor: not-allowed;
+}
